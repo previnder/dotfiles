@@ -30,4 +30,5 @@
   "diffEditor.ignoreTrimWhitespace": true,
   "workbench.browser.openLocalhostLinks": false,
   "terminal.integrated.sendKeybindingsToShell": true,
+  "claudeCode.preferredLocation": "panel",
 }
