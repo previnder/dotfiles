@@ -13,6 +13,9 @@ export PATH="$(go env GOPATH)/bin:$HOME/Scripts:$HOME/.local/bin:$GOPATH/bin:$PA
 if type brew &>/dev/null; then
   export PATH="$(brew --prefix)/bin:$PATH"
 fi
+if [[ "$(uname)" == "Linux" ]]; then
+  export PATH="$HOME/.local/bin:$PATH"
+fi
 export npm_config_prefix="$HOME/.local"
 
 alias diff='diff --color'
