@@ -9,7 +9,10 @@ alias vi='/usr/bin/vim'
 
 export GOPATH=$HOME/.go
 
-export PATH="$(brew --prefix)/bin:$(go env GOPATH)/bin:$HOME/Scripts:$HOME/.local/bin:$GOPATH/bin:$PATH"
+export PATH="$(go env GOPATH)/bin:$HOME/Scripts:$HOME/.local/bin:$GOPATH/bin:$PATH"
+if type brew &>/dev/null; then
+  export PATH="$(brew --prefix)/bin:$PATH"
+fi
 export npm_config_prefix="$HOME/.local"
 
 alias diff='diff --color'
@@ -75,4 +78,4 @@ alias json-pretty='python -m json.tool'
 
 
 # opencode
-export PATH=/Users/previnder/.opencode/bin:$PATH
+export PATH=$HOME/.opencode/bin:$PATH
